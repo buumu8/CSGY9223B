@@ -1,0 +1,59 @@
+# ADB
+
+https://developer.android.com/tools/adb#pm
+
+`adb version`
+`adb devices`
+`adb -s emulator-5554 shell`
+`adb -d shell` to use a single USB device
+
+## Upload to android
+
+`adb push <local_file_on_computer> <target_path_on_device>`
+`adb push Desktop/test.png /sdcard/Download/` upload files from windows to android
+
+## Download from android
+
+`adb pull <file_path_on_device> [<optional_target path_on_the_computer>]`
+`adb pull /sdcard/Download` download files from android to windows
+
+## Install/Uninstall
+
+`adb install <path to .apk in windows>` to install apk
+`adb uninstall <package_name>` to uninstall specific application
+
+## Start Intent
+
+`adb shell am start io.hextree.flagproject/.MainActivity`
+
+## To list packages
+
+`adb shell pm list packages` to list all installed packages
+`adb shell pm list packages -3` to list all 3rd party packages
+`adb shell pm clear <package_name>` to clear application data without removing the actual application
+
+## To List information of a package
+
+`adb shell dumpsys package <package_name>` to list information of a package
+
+## Logcat
+
+`adb logcat`
+`adb logcat -v brief` remove timestamp and condense
+Severities
+V: Verbose
+D: Debug
+I: Info
+W: Warning
+E: Error
+F: Fatal
+S: Silent => to filter out error logs
+
+`adb logcat -v brief "MainActivity:V *:S` to only log MainActivity's log
+
+## Getting APKs from a device (Noa all APKs works)
+
+1. `adb shell pm list packages -3` to list 3rd party package name
+2. `adb shell pm path <package_name>` to get the APK path
+3. `adb pull <path_to_apk>` to pull APK from the mobile phone
+4. Change the pulled APK file extension to .zip or use adex
