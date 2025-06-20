@@ -17,15 +17,6 @@ https://developer.android.com/tools/adb#pm
 `adb pull <file_path_on_device> [<optional_target path_on_the_computer>]`
 `adb pull /sdcard/Download` download files from android to windows
 
-## Install/Uninstall
-
-`adb install <path to .apk in windows>` to install apk
-`adb uninstall <package_name>` to uninstall specific application
-
-## Start Intent
-
-`adb shell am start io.hextree.flagproject/.MainActivity`
-
 ## To list packages
 
 `adb shell pm list packages` to list all installed packages
@@ -35,6 +26,15 @@ https://developer.android.com/tools/adb#pm
 ## To List information of a package
 
 `adb shell dumpsys package <package_name>` to list information of a package
+
+## Install/Uninstall
+
+`adb install <path to .apk in windows>` to install apk
+`adb uninstall <package_name>` to uninstall specific application
+
+## Start Intent
+
+`adb shell am start io.hextree.flagproject/.MainActivity`
 
 ## Logcat
 
