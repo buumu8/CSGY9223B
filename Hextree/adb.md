@@ -57,3 +57,8 @@ S: Silent => to filter out error logs
 2. `adb shell pm path <package_name>` to get the APK path
 3. `adb pull <path_to_apk>` to pull APK from the mobile phone
 4. Change the pulled APK file extension to .zip or use adex
+
+## Wireshark PCAP
+
+`emulator -tcpdump packets.cap -avd Emulator_API_34`
+`C:\Users\buumu8\AppData\Local\Android\Sdk\emulator\emulator.exe -avd Medium_Phone_API_35`
