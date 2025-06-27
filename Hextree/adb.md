@@ -21,6 +21,7 @@ https://developer.android.com/tools/adb#pm
 
 `adb shell pm list packages` to list all installed packages
 `adb shell pm list packages -3` to list all 3rd party packages
+`adb shell pm list packages -f | grep translate` to find google translate app
 `adb shell pm clear <package_name>` to clear application data without removing the actual application
 
 ## To List information of a package
@@ -31,6 +32,7 @@ https://developer.android.com/tools/adb#pm
 
 `adb install <path to .apk in windows>` to install apk
 `adb uninstall <package_name>` to uninstall specific application
+`adb -t 1 install .\base.apk` when there are multiple emulators `adb devices -l` select which one to use
 
 ## Start Intent
 
